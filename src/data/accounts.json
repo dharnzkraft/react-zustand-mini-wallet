@@ -1,0 +1,4 @@
+[
+  { "id": "main", "name": "Main Account", "balance": 1440 },
+  { "id": "savings", "name": "Savings Account", "balance": 500 }
+]

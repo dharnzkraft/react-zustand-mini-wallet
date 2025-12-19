@@ -1,0 +1,18 @@
+[
+  {
+    "id": "t1",
+    "date": "2025-01-01",
+    "merchant": "The Place",
+    "category": "Food",
+    "amount": -35,
+    "balance": 1440
+  },
+  {
+    "id": "t2",
+    "date": "2025-01-01",
+    "merchant": "Uber",
+    "category": "Transport",
+    "amount": -25,
+    "balance": 1475
+  }
+]
